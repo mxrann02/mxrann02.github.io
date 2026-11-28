@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marian Beltran | Páginas web para negocios</title>
+  <meta name="description" content="Diseño y desarrollo páginas web para negocios en Sonora y todo México. Rápidas, se ven bien en celular y llevan a tus clientes a WhatsApp.">
+
+  <!-- Tipografía: Schibsted Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+  <!-- ===== MENÚ ===== -->
+  <header class="encabezado">
+    <div class="contenedor encabezado-fila">
+      <a href="#inicio" class="logo">Marian Beltran</a>
+
+      <button class="boton-menu" id="boton-menu" aria-label="Abrir menú" aria-expanded="false" aria-controls="navegacion">
+        <span></span><span></span>
+      </button>
+
+      <nav class="navegacion" id="navegacion">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#servicios">Servicios y precios</a>
+        <a href="#proceso">Cómo trabajo</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="https://wa.me/526531124779?text=Hola%20Marian,%20quiero%20cotizar%20una%20p%C3%A1gina%20web" class="boton boton-cereza" target="_blank" rel="noopener">Cotizar mi página</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== PORTADA ===== -->
+    <section class="portada" id="inicio">
+      <div class="contenedor portada-grid">
+        <div class="portada-texto">
+          <h1>Hago páginas web para negocios que quieren que los encuentren.</h1>
+          <p>Soy Marian, estudiante de Desarrollo de Software. Diseño y programo páginas que se ven bien en celular, cargan rápido y llevan a tus clientes directo a tu WhatsApp.</p>
+          <div class="portada-acciones">
+            <a class="boton boton-cereza boton-grande" href="https://wa.me/526531124779?text=Hola%20Marian,%20quiero%20cotizar%20una%20p%C3%A1gina%20web" target="_blank" rel="noopener">Cotizar mi página</a>
+            <a class="enlace" href="#proyectos">Ver proyectos</a>
+          </div>
+        </div>
+
+        <!-- Tu foto: guárdala como img/marian.jpg -->
+        <figure class="foto-marian">
+          <img src="img/marian.jpg" alt="Marian Beltran, diseñadora web" onerror="this.remove()">
+          <span class="monograma" aria-hidden="true">MB</span>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== PROYECTOS EN VIVO (elemento estrella) ===== -->
+    <section class="seccion" id="proyectos">
+      <div class="contenedor">
+        <div class="seccion-encabezado">
+          <h2>Proyectos</h2>
+          <p>Estas páginas están funcionando ahora mismo. Cambia entre escritorio y celular para ver cómo se adaptan.</p>
+        </div>
+
+        <!-- Cada proyecto: data-url es el enlace de la página -->
+        <article class="proyecto" data-url="https://mxrann02.github.io/consultorio-dental/">
+          <div class="proyecto-info">
+            <h3>Sonrisa Clara</h3>
+            <p class="proyecto-giro">Consultorio dental</p>
+            <p>Diseño limpio y tranquilo para dar confianza. El paciente elige su motivo de visita y el botón de WhatsApp ya lleva el mensaje escrito.</p>
+            <ul class="proyecto-incluye">
+              <li>Selector "¿Qué te trae hoy?"</li>
+              <li>Abierto o cerrado en tiempo real</li>
+              <li>Lista de precios y mapa</li>
+            </ul>
+            <a class="enlace" href="https://mxrann02.github.io/consultorio-dental/" target="_blank" rel="noopener">Abrir sitio completo</a>
+          </div>
+          <div class="vista">
+            <div class="vista-botones" role="group" aria-label="Tamaño de pantalla">
+              <button class="activo" data-modo="escritorio" aria-pressed="true">Escritorio</button>
+              <button data-modo="celular" aria-pressed="false">Celular</button>
+            </div>
+            <div class="pantalla"></div>
+          </div>
+        </article>
+
+        <article class="proyecto" data-url="https://mxrann02.github.io/gimnasio-fuerza-norte/">
+          <div class="proyecto-info">
+            <h3>Fuerza Norte</h3>
+            <p class="proyecto-giro">Gimnasio</p>
+            <p>Estilo fuerte y directo. El horario de clases muestra qué clase va en curso y cuánto falta para la siguiente.</p>
+            <ul class="proyecto-incluye">
+              <li>Horario de clases en vivo</li>
+              <li>Planes mensual, trimestral y anual</li>
+              <li>Menú adaptado a celular</li>
+            </ul>
+            <a class="enlace" href="https://mxrann02.github.io/gimnasio-fuerza-norte/" target="_blank" rel="noopener">Abrir sitio completo</a>
+          </div>
+          <div class="vista">
+            <div class="vista-botones" role="group" aria-label="Tamaño de pantalla">
+              <button class="activo" data-modo="escritorio" aria-pressed="true">Escritorio</button>
+              <button data-modo="celular" aria-pressed="false">Celular</button>
+            </div>
+            <div class="pantalla"></div>
+          </div>
+        </article>
+
+        <article class="proyecto" data-url="https://mxrann02.github.io/golondrina-tattoo/">
+          <div class="proyecto-info">
+            <h3>Golondrina</h3>
+            <p class="proyecto-giro">Estudio de tatuajes y perforaciones</p>
+            <p>Estilo oscuro con letra gótica. Galería con filtros por estilo y un cotizador que manda la idea del cliente por WhatsApp.</p>
+            <ul class="proyecto-incluye">
+              <li>Galería con filtros y visor</li>
+              <li>Cotizador de tatuajes</li>
+              <li>Lista de precios de perforaciones</li>
+            </ul>
+            <a class="enlace" href="https://mxrann02.github.io/golondrina-tattoo/" target="_blank" rel="noopener">Abrir sitio completo</a>
+          </div>
+          <div class="vista">
+            <div class="vista-botones" role="group" aria-label="Tamaño de pantalla">
+              <button class="activo" data-modo="escritorio" aria-pressed="true">Escritorio</button>
+              <button data-modo="celular" aria-pressed="false">Celular</button>
+            </div>
+            <div class="pantalla"></div>
+          </div>
+        </article>
+
+        <p class="nota">Los negocios de estos proyectos son ficticios; los diseñé como muestra de mi trabajo.</p>
+      </div>
+    </section>
+
+    <!-- ===== SERVICIOS Y PRECIOS ===== -->
+    <section class="seccion seccion-tinta" id="servicios">
+      <div class="contenedor">
+        <div class="seccion-encabezado">
+          <h2>Servicios y precios</h2>
+          <p>Precios en pesos mexicanos. Te mando la cotización por escrito antes de empezar.</p>
+        </div>
+
+        <div class="servicios">
+          <article class="servicio">
+            <h3>Página básica</h3>
+            <p class="servicio-precio">desde $2,500</p>
+            <p>Una sola página con tus servicios, fotos, horario, ubicación y botón de WhatsApp.</p>
+            <p class="servicio-tiempo">Lista en 1 semana</p>
+          </article>
+          <article class="servicio servicio-principal">
+            <h3>Página de negocio</h3>
+            <p class="servicio-precio">desde $5,000</p>
+            <p>Hasta 5 secciones o páginas, algo interactivo a tu medida, formulario, mapa y tu dominio conectado.</p>
+            <p class="servicio-tiempo">Lista en 2 semanas</p>
+          </article>
+          <article class="servicio">
+            <h3>Catálogo o menú</h3>
+            <p class="servicio-precio">desde $7,000</p>
+            <p>Todo lo de la página de negocio más tus productos o tu menú con precios, y pedidos por WhatsApp.</p>
+            <p class="servicio-tiempo">Lista en 2 a 3 semanas</p>
+          </article>
+        </div>
+
+        <ul class="extras">
+          <li>
+            <div><h3>Mantenimiento mensual</h3><p>Cambios de precios, fotos y horarios, y reviso que todo funcione.</p></div>
+            <p class="extras-precio">desde $300 al mes</p>
+          </li>
+          <li>
+            <div><h3>Anuncios en Facebook e Instagram</h3><p>Creo y administro campañas para que te escriban por WhatsApp. El presupuesto de anuncios lo pagas tú directo a Meta.</p></div>
+            <p class="extras-precio">desde $1,500 al mes</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== CÓMO TRABAJO (proceso real: lleva números) ===== -->
+    <section class="seccion" id="proceso">
+      <div class="contenedor">
+        <div class="seccion-encabezado">
+          <h2>Cómo trabajo</h2>
+          <p>Todo por WhatsApp o videollamada. No importa en qué ciudad estés.</p>
+        </div>
+        <ol class="pasos">
+          <li><h3>Platicamos</h3><p>Me cuentas de tu negocio, qué vendes y qué quieres lograr.</p></li>
+          <li><h3>Cotización</h3><p>Te mando precio, tiempo de entrega y qué incluye, por escrito.</p></li>
+          <li><h3>Anticipo y material</h3><p>Con el 50% empiezo. Me mandas logo, fotos, precios y horarios.</p></li>
+          <li><h3>Primer diseño</h3><p>Te paso un enlace para verla en tu celular. Incluye 2 rondas de cambios.</p></li>
+          <li><h3>Publicación</h3><p>Conecto tu dominio, publico la página y pagas el otro 50%.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== PREGUNTAS ===== -->
+    <section class="seccion seccion-rosa" id="preguntas">
+      <div class="contenedor preguntas-grid">
+        <div class="seccion-encabezado">
+          <h2>Preguntas frecuentes</h2>
+        </div>
+        <div class="preguntas">
+          <div class="pregunta">
+            <button class="pregunta-boton" aria-expanded="false">¿Qué más tengo que pagar además de la página?</button>
+            <div class="pregunta-respuesta"><p>Solo el dominio (tu dirección, como tunegocio.com), que cuesta alrededor de $300 al año y queda a tu nombre. El hosting para páginas como estas es gratuito.</p></div>
+          </div>
+          <div class="pregunta">
+            <button class="pregunta-boton" aria-expanded="false">¿La página va a ser mía?</button>
+            <div class="pregunta-respuesta"><p>Sí. El dominio queda a tu nombre y te entrego los archivos de tu página. Si algún día quieres cambiar de diseñadora, te la llevas.</p></div>
+          </div>
+          <div class="pregunta">
+            <button class="pregunta-boton" aria-expanded="false">¿Puedo hacer cambios después?</button>
+            <div class="pregunta-respuesta"><p>Sí. Con el mantenimiento mensual hago tus cambios cada mes. Si no lo contratas, te cobro cada cambio por separado.</p></div>
+          </div>
+          <div class="pregunta">
+            <button class="pregunta-boton" aria-expanded="false">¿Trabajas con negocios de otras ciudades?</button>
+            <div class="pregunta-respuesta"><p>Sí. Todo el proceso es en línea: platicamos por WhatsApp o videollamada, y los pagos son por transferencia.</p></div>
+          </div>
+          <div class="pregunta">
+            <button class="pregunta-boton" aria-expanded="false">¿Y si no tengo fotos ni logo?</button>
+            <div class="pregunta-respuesta"><p>Te ayudo con un logo sencillo y uso fotos profesionales gratuitas mientras consigues las tuyas.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACTO ===== -->
+    <section class="contacto" id="contacto">
+      <div class="contenedor">
+        <h2>¿Tu negocio todavía no tiene página?</h2>
+        <p>Escríbeme y en menos de un día te mando una propuesta sin compromiso.</p>
+        <a class="boton boton-cereza boton-grande" href="https://wa.me/526531124779?text=Hola%20Marian,%20quiero%20cotizar%20una%20p%C3%A1gina%20web" target="_blank" rel="noopener">Escribirme por WhatsApp</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie-fila">
+      <p>Marian Beltran, diseño y desarrollo web</p>
+      <p>Sonora, México</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
