@@ -6,15 +6,22 @@
   <title>Marian Beltran | Páginas web para negocios</title>
   <meta name="description" content="Diseño y desarrollo páginas web para negocios en Sonora y todo México. Rápidas, se ven bien en celular y llevan a tus clientes a WhatsApp.">
 
-  <!-- Tipografía: Schibsted Grotesk -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Ícono de la pestaña y vista previa al compartir el enlace (WhatsApp, Facebook) -->
+  <link rel="icon" href="img/icono.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#d42a3c">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="Marian Beltran | Páginas web para negocios">
+  <meta property="og:description" content="Diseño y desarrollo páginas web para negocios en Sonora y todo México. Rápidas, se ven bien en celular y llevan a tus clientes a WhatsApp.">
+  <meta property="og:url" content="https://mxrann02.github.io/">
+  <meta property="og:image" content="https://mxrann02.github.io/img/compartir.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 
   <link rel="stylesheet" href="estilos.css">
 </head>
 
 <body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
 
   <!-- ===== MENÚ ===== -->
   <header class="encabezado">
@@ -27,6 +34,7 @@
 
       <nav class="navegacion" id="navegacion">
         <a href="#proyectos">Proyectos</a>
+        <a href="#sobre-mi">Sobre mí</a>
         <a href="#servicios">Servicios y precios</a>
         <a href="#proceso">Cómo trabajo</a>
         <a href="#preguntas">Preguntas</a>
@@ -35,7 +43,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="contenido">
 
     <!-- ===== PORTADA ===== -->
     <section class="portada" id="inicio">
@@ -129,7 +137,23 @@
           </div>
         </article>
 
-        <p class="nota">Los negocios de estos proyectos son ficticios; los diseñé como muestra de mi trabajo.</p>
+        <p class="nota">Los negocios de estos proyectos son ficticios; los diseñé como muestra de mi trabajo. Si tocas sus botones de WhatsApp, el mensaje me llega a mí.</p>
+      </div>
+    </section>
+
+    <!-- ===== SOBRE MÍ ===== -->
+    <section class="seccion" id="sobre-mi">
+      <div class="contenedor sobre-grid">
+        <div class="sobre-texto">
+          <h2>Sobre mí</h2>
+          <p>Me llamo Marian Beltran y estudio Desarrollo de Software en Sonora. Programo cada página a mano, sin plantillas, para que cargue rápido y se vea como tu negocio y no como el de todos.</p>
+          <p>Trabajo directo contigo, sin intermediarios: la persona que te cotiza es la misma que diseña, programa y te responde cuando necesitas un cambio.</p>
+        </div>
+        <dl class="sobre-datos">
+          <div><dt>Con qué trabajo</dt><dd>HTML, CSS y JavaScript escritos a mano. Java y MySQL cuando hace falta guardar datos. Git y GitHub para guardar cada versión.</dd></div>
+          <div><dt>Qué te entrego</dt><dd>Tu página publicada, sus archivos, y plantillas base de aviso de privacidad y términos de uso adaptadas a tu negocio.</dd></div>
+          <div><dt>Dónde trabajo</dt><dd>Desde Sonora, en línea, para negocios de México y de Estados Unidos.</dd></div>
+        </dl>
       </div>
     </section>
 
@@ -216,8 +240,12 @@
             <div class="pregunta-respuesta"><p>Sí. Todo el proceso es en línea: platicamos por WhatsApp o videollamada, y los pagos son por transferencia.</p></div>
           </div>
           <div class="pregunta">
+            <button class="pregunta-boton" aria-expanded="false">¿La página incluye aviso de privacidad?</button>
+            <div class="pregunta-respuesta"><p>Sí. Incluyo plantillas base de aviso de privacidad y términos de uso con los datos de tu negocio, y la página no usa cookies ni rastreadores. Son plantillas, no asesoría legal: te recomiendo que un abogado las revise, sobre todo si vendes en línea o atiendes clientes de Estados Unidos.</p></div>
+          </div>
+          <div class="pregunta">
             <button class="pregunta-boton" aria-expanded="false">¿Y si no tengo fotos ni logo?</button>
-            <div class="pregunta-respuesta"><p>Te ayudo con un logo sencillo y uso fotos profesionales gratuitas mientras consigues las tuyas.</p></div>
+            <div class="pregunta-respuesta"><p>Te ayudo con un logo sencillo y uso fotos de bancos con licencia para uso comercial (como Unsplash o Pexels) mientras consigues las tuyas.</p></div>
           </div>
         </div>
       </div>
@@ -229,6 +257,7 @@
         <h2>¿Tu negocio todavía no tiene página?</h2>
         <p>Escríbeme y en menos de un día te mando una propuesta sin compromiso.</p>
         <a class="boton boton-cereza boton-grande" href="https://wa.me/526531124779?text=Hola%20Marian,%20quiero%20cotizar%20una%20p%C3%A1gina%20web" target="_blank" rel="noopener">Escribirme por WhatsApp</a>
+        <p class="nota-privacidad">Al escribirme por WhatsApp, tus datos se tratan conforme a mi <a href="aviso-de-privacidad.html">aviso de privacidad</a>.</p>
       </div>
     </section>
 
@@ -236,8 +265,12 @@
 
   <footer class="pie">
     <div class="contenedor pie-fila">
-      <p>Marian Beltran, diseño y desarrollo web</p>
-      <p>Sonora, México</p>
+      <p>&copy; 2026 Marian Beltran, diseño y desarrollo web. Sonora, México.</p>
+      <nav class="pie-legal" aria-label="Información legal">
+        <a href="aviso-de-privacidad.html">Aviso de privacidad</a>
+        <a href="terminos.html">Términos de uso</a>
+      </nav>
+      <p>Diseño y desarrollo: Marian Beltran</p>
     </div>
   </footer>
 
