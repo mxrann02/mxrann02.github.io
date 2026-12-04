@@ -1,7 +1,11 @@
 Licencias de las fuentes usadas en este sitio (SIL Open Font License 1.1).
-Descargadas de Google Fonts el 30 de noviembre de 2026.
+Schibsted Grotesk descargada de Google Fonts el 30 de noviembre de 2026.
+Bricolage Grotesque descargada de Google Fonts el 4 de diciembre de 2026.
 
-===== Schibsted Grotesk =====
+===== Bricolage Grotesque (títulos) =====
+Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)
+
+===== Schibsted Grotesk (texto) =====
 Copyright 2023 The Schibsted-Grotesk Project Authors (https://github.com/schibsted/schibsted-grotesk)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
