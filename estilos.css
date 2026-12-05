@@ -20,9 +20,10 @@
 /* ----- 1. Variables (colores en un solo lugar) ----- */
 :root {
   --blanco: #ffffff;
-  --fondo: #f5f7fa;          /* blanco con un toque gris azulado */
+  --pagina: #f9f6ef;         /* crema muy suave: fondo general de la página */
+  --fondo: #f1ece2;          /* crema un poco más oscuro, para secciones alternas */
   --niebla: #e9eef4;         /* gris azulado claro, para bloques */
-  --linea: #d5dde7;          /* líneas divisorias */
+  --linea: #e1d9cb;          /* líneas divisorias */
   --tinta: #0e1b2c;          /* azul casi negro: texto principal */
   --gris: #4b5869;           /* texto secundario (contraste 7:1 sobre blanco) */
   --azul: #1e4a8c;           /* azul principal: botones y detalles */
@@ -44,7 +45,7 @@ body {
   font-size: 1.0625rem;
   line-height: 1.6;
   color: var(--tinta);
-  background: var(--blanco);
+  background: var(--pagina);
   -webkit-font-smoothing: antialiased;
 }
 img { display: block; max-width: 100%; }
@@ -73,7 +74,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--azul); outline-
 .enlace:hover { color: var(--azul); text-decoration-color: var(--azul); }
 
 /* ----- 4. Menú ----- */
-.encabezado { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,.92); backdrop-filter: blur(8px); border-bottom: 1px solid var(--linea); }
+.encabezado { position: sticky; top: 0; z-index: 40; background: color-mix(in srgb, var(--pagina) 92%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--linea); }
 .encabezado-fila { display: flex; justify-content: space-between; align-items: center; height: 72px; }
 .logo { font-weight: 800; font-size: 1.22rem; letter-spacing: -0.02em; color: var(--tinta); text-decoration: none; }
 .navegacion { display: flex; align-items: center; gap: 28px; }
@@ -83,7 +84,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--azul); outline-
 .boton-menu span { display: block; width: 24px; height: 2px; margin: 6px auto; background: var(--tinta); transition: transform .25s; }
 
 /* ----- 5. Portada ----- */
-.portada { padding: 88px 0 96px; background: linear-gradient(180deg, var(--fondo) 0%, var(--blanco) 100%); border-bottom: 1px solid var(--linea); }
+.portada { padding: 88px 0 96px; background: linear-gradient(180deg, var(--fondo) 0%, var(--pagina) 100%); border-bottom: 1px solid var(--linea); }
 .portada-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr); gap: 72px; align-items: center; }
 .portada h1 { font-size: clamp(2.6rem, 5.6vw, 4.6rem); line-height: 1.02; letter-spacing: -0.035em; margin-bottom: 26px; max-width: 15ch; }
 .portada-texto p { font-size: 1.2rem; color: var(--gris); max-width: 50ch; margin-bottom: 36px; }
@@ -278,7 +279,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--azul); outline-
   .navegacion {
     position: absolute; top: 72px; left: 0; right: 0;
     flex-direction: column; align-items: stretch; gap: 0;
-    background: var(--blanco); border-bottom: 1px solid var(--linea);
+    background: var(--pagina); border-bottom: 1px solid var(--linea);
     padding: 0 24px; max-height: 0; overflow: hidden; visibility: hidden;
     transition: max-height .3s ease, padding .3s ease, visibility .3s;
   }
